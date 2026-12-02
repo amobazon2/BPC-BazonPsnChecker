@@ -1,0 +1,12 @@
+{
+    "app_name": "BPC",
+    "debug": false,
+    "log_level": "INFO",
+    "max_workers": 30,
+    "timeout": 15,
+    "data_directory": ".",
+    "output_directory": ".",
+    "telegram_token": "",
+    "telegram_chat_id": "",
+    "discord_webhook": ""
+}
